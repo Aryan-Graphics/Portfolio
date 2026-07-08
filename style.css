@@ -1,0 +1,140 @@
+:root{
+    --black:#000000;
+    --dark-brown:#1F150C;
+    --brown:#412D15;
+    --cream:#E1DCC9;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--cream);
+    color:var(--dark-brown);
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+}
+
+header, nav, section, footer{
+    max-width:800px;
+    margin:0 auto;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+header{
+    padding-top:60px;
+    padding-bottom:25px;
+    border-bottom:3px solid var(--black);
+}
+
+header h1{
+    font-family:Georgia, 'Times New Roman', serif;
+    font-size:2.75rem;
+    color:var(--black);
+    letter-spacing:1px;
+}
+
+header p{
+    margin-top:8px;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:0.85rem;
+    color:var(--brown);
+}
+
+nav{
+    padding-top:15px;
+    padding-bottom:15px;
+    border-bottom:1px solid var(--brown);
+}
+
+nav a{
+    color:var(--dark-brown);
+    text-decoration:none;
+    margin-right:25px;
+    font-weight:bold;
+    text-transform:uppercase;
+    font-size:0.85rem;
+    letter-spacing:1px;
+    padding-bottom:4px;
+    border-bottom:2px solid transparent;
+}
+
+nav a:hover{
+    color:var(--black);
+    border-bottom:2px solid var(--black);
+}
+
+section{
+    padding-top:45px;
+    padding-bottom:45px;
+    border-bottom:1px solid rgba(65,45,21,0.25);
+}
+
+section:last-of-type{
+    border-bottom:none;
+}
+
+h2{
+    font-family:Georgia, 'Times New Roman', serif;
+    display:inline-block;
+    font-size:1.4rem;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    color:var(--black);
+    padding-bottom:8px;
+    margin-bottom:20px;
+    border-bottom:2px solid var(--brown);
+}
+
+#skills ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+#skills li{
+    padding:6px 16px;
+    border:1px solid var(--brown);
+    border-radius:20px;
+    font-size:0.9rem;
+}
+
+.project{
+    padding:20px 0;
+    border-top:1px solid rgba(65,45,21,0.25);
+}
+
+.project:first-of-type{
+    border-top:none;
+    padding-top:0;
+}
+
+.project h3{
+    font-family:Georgia, 'Times New Roman', serif;
+    font-size:1.15rem;
+    color:var(--brown);
+    margin-bottom:6px;
+}
+
+#contact a{
+    color:var(--black);
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding-top:25px;
+    padding-bottom:25px;
+    margin-top:20px;
+    border-top:3px solid var(--black);
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-size:0.75rem;
+    color:var(--brown);
+}
